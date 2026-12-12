@@ -37,7 +37,7 @@ Weekly subcontractor access notifications support approximately 50–100 records
 | Case study | Capability |
 | --- | --- |
 | [Reporting reliability](#01--data-engineering--reporting-reliability) | Data integration and refresh reliability |
-| [Project lifecycle analytics](#02--project-lifecycle--pipeline-analytics) | Business intelligence and low-code applications |
+| [Project lifecycle analytics](#02--sheq-pipeline--contract-lifecycle-analytics) | Business intelligence and low-code applications |
 | [Subcontractor access notifications](#06--subcontractor-access-notifications) | Automation with human oversight |
 | [Vehicle inspection analytics](#10--vehicle-inspection-analytics) | Data modelling and operational compliance |
 
@@ -65,29 +65,29 @@ I translate operational and governance requirements into practical analytics, da
 
 **Technologies / capabilities:** Databricks · SQL · Power BI · APIs
 
-### 02 | Project Lifecycle & Pipeline Analytics
+### 02 | SHEQ Pipeline & Contract Lifecycle Analytics
 
-**Business Problem:** Stakeholders needed consolidated visibility across pre-contracts, mobilisation and demobilisation.
+**Business Problem:** Stakeholders needed consolidated visibility of pre-contract support, bids, contract extensions, mobilisation and demobilisation.
 
-**Requirements & approach:** Worked from the need for visibility across lifecycle stages and translated reporting and data-entry requirements into report and application enhancements, including testing a new business-support toggle.
+**Requirements & approach:** Refined reporting logic across lifecycle stages, clarified project-support requirements and incorporated stakeholder feedback and validation.
 
-**Solution:** Developed pipeline reporting and enhanced structured data capture through low-code applications.
+**Solution:** Developed and enhanced Power BI pipeline reporting to provide consistent visibility of contract lifecycle stages and support requirements.
 
-**Business Impact:** Improved visibility of project stages and supported readiness and closeout decisions.
+**Business Impact:** Improved visibility of project readiness, support requirements and closeout activities, supporting planning and prioritisation.
 
-**Technologies / capabilities:** Power BI · Power Apps
+**Technologies / capabilities:** Power BI · Data modelling · Business analysis
 
 ### 03 | Leadership Learning Cohort Automation
 
-**Business Problem:** Employee additions, removals and organisational changes required manual reconciliation.
+**Business Problem:** Stakeholders lacked automated visibility of cohort additions, removals and organisational changes.
 
-**Requirements & approach:** Clarified which employee and organisational changes stakeholders needed to monitor, and aligned the weekly notification schedule with the source-list update process.
+**Requirements & approach:** Aligned change detection and notification timing with the SharePoint source-list update process.
 
-**Solution:** Developed scheduled change detection and notifications for People, Safety and Sustainability stakeholders.
+**Solution:** Developed a scheduled Power Automate workflow to identify added and removed cohort members and changes to organisational identifiers and paths, and distribute weekly email notifications to relevant stakeholders.
 
-**Business Impact:** Reduced manual reconciliation and supported accurate cohort administration.
+**Business Impact:** Improved visibility of membership changes, supported timely follow-up and streamlined cohort administration.
 
-**Technologies / capabilities:** Power Automate · SharePoint
+**Technologies / capabilities:** Power Automate · SharePoint · Change detection · Email notifications
 
 ### 04 | Overdue Actions Reporting
 
@@ -196,6 +196,18 @@ I translate operational and governance requirements into practical analytics, da
 **Business Impact:** Supported monitoring and informed environmental decisions.
 
 **Technologies / capabilities:** Power BI · Analytics
+
+### 13 | Project Support Pipeline Tracker
+
+**Business Problem:** Project support teams needed structured capture of opportunity and support information across contract lifecycle stages.
+
+**Requirements & approach:** Translated stakeholder requirements into application enhancements, including a Yes/No business-support indicator, and tested the data-entry behaviour.
+
+**Solution:** Enhanced a Power Apps application integrated with SharePoint to capture opportunity identifiers and project-support information for downstream SHEQ Pipeline reporting.
+
+**Business Impact:** Improved consistency of information capture and visibility of project support requirements, supporting planning and prioritisation.
+
+**Technologies / capabilities:** Power Apps · SharePoint · Power BI · Requirements analysis · Testing
 
 ## Delivery and quality assurance
 
