@@ -1,0 +1,3 @@
+# AI-assisted risk summary prototype
+
+Independent prototype using synthetic action records. Run `python assistant.py` to generate a structured prompt for an LLM. The script does not call an AI service or claim to generate AI recommendations. Future integration should validate model output, require human review, and keep credentials in environment variables. Never send confidential records to an unapproved service.
