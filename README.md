@@ -97,7 +97,7 @@ I translate operational and governance requirements into practical analytics, da
 
 **Requirements & approach:** Focused reporting on actions requiring review and completion, and the stakeholder roles responsible for follow-up.
 
-**Solution:** Automated reporting and notifications to SHEQ advisors, business managers and group managers.
+**Solution:** Supported automated overdue-action reporting and notifications to relevant SHEQ and management stakeholders, enabling targeted review and follow-up.
 
 **Business Impact:** Strengthened visibility, accountability and follow-up of overdue actions.
 
@@ -109,7 +109,7 @@ I translate operational and governance requirements into practical analytics, da
 
 **Requirements & approach:** Focused on recurring visibility of outstanding work and reducing repetitive distribution effort.
 
-**Solution:** Automated recurring action reporting and distribution.
+**Solution:** Supported recurring outstanding-action reporting and automated distribution to relevant stakeholders.
 
 **Business Impact:** Supported consistent monitoring and reduced repetitive reporting effort.
 
@@ -187,17 +187,15 @@ I translate operational and governance requirements into practical analytics, da
 
 **Technologies / capabilities:** Power BI · Data transformation
 
-### 12 | Environmental Performance Analytics
+### 12 | Environmental Management — Working Check Reports
 
-**Business Problem:** Environmental indicators needed consolidated reporting.
+**Business Problem:** Environmental stakeholders needed consolidated visibility of operational environmental indicators.
 
-**Requirements & approach:** Incorporated environmental stakeholder feedback during report development and the transition from pilot to production.
+**Solution:** Developed and enhanced Power BI reporting covering environmental exposures, critical control checks, leading activities, idling and waste. Incorporated stakeholder feedback during pilot validation and transition to production.
 
-**Solution:** Developed environmental reporting views for operational stakeholders.
+**Business Impact:** Supported operational environmental monitoring and informed stakeholder follow-up through consolidated reporting.
 
-**Business Impact:** Supported monitoring and informed environmental decisions.
-
-**Technologies / capabilities:** Power BI · Analytics
+**Technologies / capabilities:** Power BI · Data modelling · Stakeholder validation · Production delivery
 
 ### 13 | Project Support Pipeline Tracker
 
@@ -210,6 +208,16 @@ I translate operational and governance requirements into practical analytics, da
 **Business Impact:** Improved consistency of information capture and visibility of project support requirements, supporting planning and prioritisation.
 
 **Technologies / capabilities:** Power Apps · SharePoint · Power BI · Requirements analysis · Testing
+
+### 14 | Quality Reporting — Working Check Reports
+
+**Business Problem:** Quality stakeholders needed accessible reporting to support operational quality and compliance monitoring.
+
+**Solution:** Delivered quality reporting enhancements within the Working Check Reports suite, incorporating stakeholder requirements and feedback.
+
+**Business Impact:** Supported stakeholder visibility of quality performance and operational compliance.
+
+**Technologies / capabilities:** Power BI · Business intelligence · Stakeholder engagement
 
 ## Delivery and quality assurance
 
