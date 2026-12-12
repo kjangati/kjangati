@@ -1,9 +1,13 @@
-# Compliance monitoring demonstration
+# Overdue Actions | Automated compliance reporting
 
-Independent portfolio example using fictional records. Not an employer system.
+**Business challenge:** Ensure outstanding safety and compliance actions receive timely review and completion.
 
-Run `python monitor.py` from this folder. The script produces a deterministic overdue-action summary and prioritised exceptions as of 2026-01-15. Closed actions are excluded; actions due today are not overdue. The output is suitable for a scheduled reporting workflow or BI ingestion.
+**Professional solution:** Scheduled overdue-action reporting informs SHEQ advisors, business managers and group managers of actions requiring review and completion.
 
-Business value: consistent exception detection and prioritised follow-up. Production integration, email delivery and Power BI visuals are not included.
+**Independent demonstration:** Run `python monitor.py`. Fictional actions are evaluated as of 2026-01-15. Closed actions and actions due today are excluded. The example prepares prioritised exceptions and a simulated stakeholder notification, without sending email.
 
-Architecture: fictional actions → validation → overdue rules → summary and exception JSON.
+**Business value:** Improved visibility, accountability and timely follow-up.
+
+![Conceptual workflow](workflow.svg)
+
+The example uses synthetic records and generic recipient roles, not internal distribution lists. Priority ordering is illustrative, not a claim about the employer's exact rules.
