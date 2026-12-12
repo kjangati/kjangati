@@ -134,20 +134,6 @@ I design business intelligence, data integration and workflow automation solutio
 
 **Technologies / capabilities:** Power BI · Analytics
 
-## Independent technical demonstrations
-
-AI-assisted examples using fictional data, separate from professional implementations. These are introductory prototypes, not production deployments.
-
-- [Compliance monitoring](projects/compliance-monitor)
-- [Workforce change detection](projects/workflow-automation)
-- [Data quality](projects/data-quality)
-- [Data engineering](projects/data-engineering)
-- [AI risk assistant — prompt prototype](projects/ai-risk-assistant)
-
-## Professional development
-
-Python, modern data engineering and responsible AI-enabled automation.
-
 ## Confidentiality
 
 Professional case studies are anonymised. No employer-owned code, internal URLs, employee or client records, credentials or proprietary screenshots are included. Business impact is qualitative; no unverified numerical results are claimed.
