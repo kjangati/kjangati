@@ -1,0 +1,3 @@
+# Workforce change detection and notification routing
+
+Independent Python simulation of scheduled change detection. Run `python changes.py`. Compares fictional snapshots and identifies additions, removals and organisational changes. Generates a notification payload for review; does not send email or modify access. A production Power Automate implementation could schedule the comparison and route approved notifications. Access changes must remain subject to administrator approval.
