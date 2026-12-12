@@ -36,7 +36,7 @@ Weekly subcontractor access notifications support approximately 50–100 records
 
 | Case study | Capability |
 | --- | --- |
-| [Reporting reliability](#01--data-engineering--reporting-reliability) | Data integration and refresh reliability |
+| [Reporting reliability](#01--novus-data-integration--reporting-modernisation) | Data integration and refresh reliability |
 | [Project lifecycle analytics](#02--sheq-pipeline--contract-lifecycle-analytics) | Business intelligence and low-code applications |
 | [Subcontractor access notifications](#06--subcontractor-access-notifications) | Automation with human oversight |
 | [Vehicle inspection analytics](#10--vehicle-inspection-analytics) | Data modelling and operational compliance |
@@ -53,17 +53,19 @@ I translate operational and governance requirements into practical analytics, da
 
 ## Selected professional achievements
 
-### 01 | Data Engineering & Reporting Reliability
+### 01 | Novus Data Integration & Reporting Modernisation
 
-**Business Problem:** Direct API connections caused recurring report refresh failures.
+**Business Problem:** Direct API-based Power BI connections using API credentials introduced reporting-layer dependencies and recurring refresh challenges.
 
-**Requirements & approach:** Investigated recurring refresh failures and identified direct API dependency as a reporting-layer constraint. My contribution was introducing the revised integration approach, developing reporting views and building Power BI reports.
+**Requirements & approach:** Investigated refresh and source-data issues and contributed to the transition to a Databricks-based reporting architecture in collaboration with the data team.
 
-**Solution:** Introduced Databricks-based ingestion and curated SQL views as the reporting source for Power BI.
+**Solution:** Developed SQL reporting views in Azure Databricks and connected Power BI to the curated views. Applied data transformations, business logic and validation to support operational inspection and attendance reporting.
 
-**Business Impact:** Reduced direct API dependency at the reporting layer and supported more maintainable, reliable reporting.
+**Individual contribution:** Hands-on SQL view development, Power BI connectivity, semantic modelling, source-record validation and refresh troubleshooting.
 
-**Technologies / capabilities:** Databricks · SQL · Power BI · APIs
+**Business Impact:** Reduced direct API dependency within Power BI, centralised reporting logic and supported more maintainable and reliable reporting.
+
+**Technologies / capabilities:** Azure Databricks · SQL views · APIs · Power BI · Data integration · Data quality
 
 ### 02 | SHEQ Pipeline & Contract Lifecycle Analytics
 
