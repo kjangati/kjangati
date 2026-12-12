@@ -2,9 +2,35 @@
 
 **Data & Analytics Specialist | Data Engineering | Intelligent Automation**
 
-Brisbane, Australia
+Brisbane, Australia · Eight years of professional experience
 
 > Transforming operational data into actionable insights, reliable reporting and automated business processes.
+
+## Career highlights
+
+- Enterprise analytics, semantic modelling, operational compliance reporting and workflow automation in infrastructure services.
+- Azure data integration and ETL experience in public-sector land information.
+- End-to-end delivery: requirements, development, testing, stakeholder validation and ongoing improvement.
+
+## Technical expertise
+
+| Area | Technologies and capabilities |
+| --- | --- |
+| Analytics | Power BI, DAX, Power Query, semantic modelling |
+| Data engineering | SQL, Azure Databricks, Azure Data Factory, ETL, APIs |
+| Automation | Power Automate, Power Apps, SharePoint |
+| Governance | Alation, data quality, exception reporting, access controls |
+
+## Featured work
+
+| Case study | Capability |
+| --- | --- |
+| [Reporting reliability](#01--data-engineering--reporting-reliability) | Data integration and refresh reliability |
+| [Project lifecycle analytics](#02--project-lifecycle--pipeline-analytics) | Business intelligence and low-code applications |
+| [Subcontractor access notifications](#06--subcontractor-access-notifications) | Automation with human oversight |
+| [Vehicle inspection analytics](#10--vehicle-inspection-analytics) | Data modelling and operational compliance |
+
+[Explore technical architecture and quality assurance](technical-architecture.md)
 
 ## Professional profile
 
