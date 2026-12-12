@@ -9,7 +9,6 @@ Brisbane, Australia · Eight years of professional experience
 ## Career highlights
 
 - Enterprise analytics, semantic modelling, operational compliance reporting and workflow automation in infrastructure services.
-- Azure data integration and ETL experience in public-sector land information.
 - End-to-end delivery: requirements, development, testing, stakeholder validation and ongoing improvement.
 
 ## Technical expertise
@@ -17,9 +16,21 @@ Brisbane, Australia · Eight years of professional experience
 | Area | Technologies and capabilities |
 | --- | --- |
 | Analytics | Power BI, DAX, Power Query, semantic modelling |
-| Data engineering | SQL, Azure Databricks, Azure Data Factory, ETL, APIs |
+| Data engineering | SQL, Azure Databricks, reporting views, ETL, APIs |
 | Automation | Power Automate, Power Apps, SharePoint |
 | Governance | Alation, data quality, exception reporting, access controls |
+
+## Hands-on SQL and Databricks development
+
+Develop SQL queries and reporting views in Azure Databricks, applying joins, aggregations, transformations and business rules to prepare data for Power BI. Validate reporting outputs against source records, investigate discrepancies and troubleshoot refresh and integration issues.
+
+## Data governance and stewardship — Alation
+
+As a Data Steward, my capabilities include reviewing data assets and their business context, endorsing trusted assets, configuring alerts, monitoring data quality and scheduling data quality monitors. I support data discoverability, quality assessment and stakeholder discussions about exceptions and remediation.
+
+## Operational scale
+
+Weekly subcontractor access notifications support approximately 50–100 records per week, with volume varying by week. The workflow consolidates requests for authorised administrators while retaining access-control boundaries. This is a measure of workload supported, not a measured time or cost saving.
 
 ## Featured work
 
@@ -34,7 +45,7 @@ Brisbane, Australia · Eight years of professional experience
 
 ## Professional profile
 
-I translate operational and governance requirements into practical analytics, data integration and automation solutions. My experience spans infrastructure services and public-sector land information. I work with stakeholders to clarify reporting needs, investigate source-data and refresh issues, develop solutions, validate outputs and incorporate feedback.
+I translate operational and governance requirements into practical analytics, data integration and automation solutions. My featured work focuses on recent enterprise solutions in infrastructure services. I work with stakeholders to clarify reporting needs, investigate source-data and refresh issues, develop solutions, validate outputs and incorporate feedback.
 
 **How I deliver value:** Understand the business decision and audience → investigate data and process constraints → design and implement a suitable solution → validate results with stakeholders → support reliable reporting and ongoing improvements.
 
