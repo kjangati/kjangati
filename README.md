@@ -4,94 +4,150 @@
 
 Brisbane, Australia
 
-> Turning complex data into trusted insights, scalable reporting and automated business processes.
+> Transforming operational data into actionable insights, reliable reporting and automated business processes.
 
 ## Professional profile
 
-I design analytics and automation solutions that connect operational data with business decisions. My experience spans enterprise business intelligence, data integration, compliance analytics, workflow automation and data quality. I focus on reducing repetitive manual work, improving visibility of exceptions and making information actionable for stakeholders.
+I design business intelligence, data integration and workflow automation solutions with a focus on reporting reliability, operational visibility, data quality and governance.
 
-## Core capabilities
+**Core technologies:** Power BI · DAX · Power Query · SQL · Databricks · Power Automate · Power Apps · SharePoint
 
-| Business intelligence | Data engineering | Intelligent automation | Governance |
-| --- | --- | --- | --- |
-| Power BI, DAX, Power Query | SQL, Databricks, ETL, dimensional modelling | Power Automate, Power Apps, SharePoint | Data validation, exception monitoring, compliance reporting |
+## Selected professional achievements
 
-**Developing expertise:** Python, AI-enabled workflows and modern data engineering.
+### 01 | Data Engineering & Reporting Reliability
 
-## Selected professional project portfolio
+**Business Problem:** Direct API connections caused recurring report refresh failures.
 
-The following are anonymised summaries of professional work, not copies of employer-owned systems.
+**Solution:** Introduced Databricks-based ingestion and curated SQL views as the reporting source for Power BI.
 
-### Intelligent automation & operational reporting
+**Business Impact:** Reduced direct API dependency at the reporting layer and supported more maintainable, reliable reporting.
 
-| Project | Solution and business value |
-| --- | --- |
-| Overdue actions reporting | Exception-focused reporting to surface overdue responsibilities and support timely follow-up. |
-| Weekly actions reporting | Recurring reporting to provide consistent visibility of outstanding work and reduce repetitive reporting effort. |
-| Workforce cohort change tracking | Scheduled comparison of organisational changes and automated notifications to support accurate cohort administration. |
-| Subcontractor access notifications | Automated weekly administrator notifications for access requests, retaining human approval and respecting permission boundaries. |
-| Group distribution alerts | Targeted notifications to support timely stakeholder communication. |
-| New project notifications | Workflow-based distribution of new project information to relevant groups. |
+**Technologies / capabilities:** Databricks · SQL · Power BI · APIs
 
-### Data engineering & business intelligence
+### 02 | Project Lifecycle & Pipeline Analytics
 
-| Project | Solution and business value |
-| --- | --- |
-| Vehicle inspection analytics | Integrated inspection records, transformed checklist responses and modelled weekly completion and failed-item reporting. |
-| Workforce meeting attendance | Structured attendance data, linked form status and enabled worker-level search and participation analysis. |
-| Environmental performance analytics | Consolidated environmental indicators into accessible reporting to support operational monitoring. |
-| Operational pipeline management | Enhanced data capture and reporting through low-code applications and business intelligence. |
+**Business Problem:** Stakeholders needed consolidated visibility across pre-contracts, mobilisation and demobilisation.
 
-### Data quality & governance
+**Solution:** Developed pipeline reporting and enhanced structured data capture through low-code applications.
 
-| Project | Solution and business value |
-| --- | --- |
-| Hazard review monitoring | Reporting to support governance review and visibility of hazard-related exceptions. |
-| Event review monitoring | Analytics supporting review oversight and follow-up of operational events. |
-| Missing employee identifier detection | Exception reporting to identify incomplete workforce identifiers and support remediation. |
-| Compliance exception reporting | Focused reporting to surface gaps and support governance follow-up. |
+**Business Impact:** Improved visibility of project stages and supported readiness and closeout decisions.
 
+**Technologies / capabilities:** Power BI · Power Apps
 
-## Technical demonstration projects
+### 03 | Leadership Learning Cohort Automation
 
-Independent, AI-assisted portfolio examples using synthetic data. These are not employer implementations. Review and run the examples before discussing them as hands-on experience.
+**Business Problem:** Employee additions, removals and organisational changes required manual reconciliation.
 
-| Project | Implementation |
-| --- | --- |
-| [Compliance monitoring](projects/compliance-monitor) | Python overdue-action rules |
-| [Workflow automation](projects/workflow-automation) | Python snapshot comparison |
-| [Data quality](projects/data-quality) | Missing and duplicate identifier checks |
-| [Data engineering](projects/data-engineering) | Local SQLite bronze/silver/gold pipeline |
-| [AI risk assistant](projects/ai-risk-assistant) | LLM prompt prototype; no live model integration |
+**Solution:** Developed scheduled change detection and notifications for People, Safety and Sustainability stakeholders.
 
-## Technical approach
+**Business Impact:** Reduced manual reconciliation and supported accurate cohort administration.
 
-```mermaid
-flowchart LR
-    A[Operational data] --> B[Ingest and transform]
-    B --> C[Validate and model]
-    C --> D[Analytics and reporting]
-    C --> E[Exception detection]
-    E --> F[Workflow and notifications]
-    D --> G[Business decisions]
-    F --> G
-```
+**Technologies / capabilities:** Power Automate · SharePoint
 
-I approach solutions through requirements discovery, source analysis, data transformation, modelling, validation, deployment and stakeholder feedback.
+### 04 | Overdue Actions Reporting
 
-## AI & future-focused development
+**Business Problem:** Outstanding safety and compliance actions required timely review and completion.
 
-My next area of development is combining data engineering and established workflow automation with AI-assisted analysis, intelligent exception triage and responsible automation. AI-enabled prototypes are distinguished from delivered rule-based enterprise workflows.
+**Solution:** Automated reporting and notifications to SHEQ advisors, business managers and group managers.
 
-## Professional experience
+**Business Impact:** Strengthened visibility, accountability and follow-up of overdue actions.
 
-- **Data & Analytics Specialist / Data & Systems Analyst** — enterprise infrastructure and services sector.
-- **Data & Business Analyst** — public-sector land information and business analytics.
+**Technologies / capabilities:** Reporting · Workflow automation
+
+### 05 | Weekly Actions Reporting
+
+**Business Problem:** Stakeholders needed recurring visibility of outstanding actions.
+
+**Solution:** Automated recurring action reporting and distribution.
+
+**Business Impact:** Supported consistent monitoring and reduced repetitive reporting effort.
+
+**Technologies / capabilities:** Scheduled reporting · Automation
+
+### 06 | Subcontractor Access Notifications
+
+**Business Problem:** External access requests required administrator intervention.
+
+**Solution:** Automated weekly notifications to administrators while retaining human approval.
+
+**Business Impact:** Streamlined access-request coordination without bypassing permission controls.
+
+**Technologies / capabilities:** Power Automate · SharePoint
+
+### 07 | Group Distribution Alerts & New Project Notifications
+
+**Business Problem:** Relevant stakeholders needed timely updates.
+
+**Solution:** Developed automated distribution alerts and new project notifications.
+
+**Business Impact:** Supported consistent and timely stakeholder communication.
+
+**Technologies / capabilities:** Workflow automation
+
+### 08 | Governance Hazard & Event Reviews
+
+**Business Problem:** Governance stakeholders needed visibility of records requiring review.
+
+**Solution:** Developed reporting to surface hazard and event review exceptions.
+
+**Business Impact:** Supported oversight and targeted follow-up.
+
+**Technologies / capabilities:** Business intelligence · Governance
+
+### 09 | Missing Employee Identifier Detection
+
+**Business Problem:** Incomplete workforce identifiers affected data completeness.
+
+**Solution:** Developed exception reporting to identify missing identifiers.
+
+**Business Impact:** Supported targeted remediation and improved data quality.
+
+**Technologies / capabilities:** Data validation · Exception reporting
+
+### 10 | Vehicle Inspection Analytics
+
+**Business Problem:** Stakeholders needed visibility of inspection completion and failed checklist items.
+
+**Solution:** Integrated inspection data and developed weekly compliance and exception reporting.
+
+**Business Impact:** Supported operational monitoring and targeted follow-up.
+
+**Technologies / capabilities:** Databricks · Power BI · Data modelling
+
+### 11 | Toolbox Attendance Analytics
+
+**Business Problem:** Attendance records needed to be accessible for workforce participation analysis.
+
+**Solution:** Structured attendance data and enabled worker-level search and form-status reporting.
+
+**Business Impact:** Improved visibility of participation and attendance records.
+
+**Technologies / capabilities:** Power BI · Data transformation
+
+### 12 | Environmental Performance Analytics
+
+**Business Problem:** Environmental indicators needed consolidated reporting.
+
+**Solution:** Developed environmental reporting views for operational stakeholders.
+
+**Business Impact:** Supported monitoring and informed environmental decisions.
+
+**Technologies / capabilities:** Power BI · Analytics
+
+## Independent technical demonstrations
+
+AI-assisted examples using fictional data, separate from professional implementations. These are introductory prototypes, not production deployments.
+
+- [Compliance monitoring](projects/compliance-monitor)
+- [Workforce change detection](projects/workflow-automation)
+- [Data quality](projects/data-quality)
+- [Data engineering](projects/data-engineering)
+- [AI risk assistant — prompt prototype](projects/ai-risk-assistant)
+
+## Professional development
+
+Python, modern data engineering and responsible AI-enabled automation.
 
 ## Confidentiality
 
-This portfolio uses high-level, anonymised descriptions. No employer-owned source code, internal links, client or employee records, operational figures, credentials or proprietary screenshots are included. Business benefits are described qualitatively; no unverified performance metrics are claimed.
-
----
-
-**Professional interests:** Data Analytics · Data Engineering · Business Intelligence · Intelligent Automation · Data Quality · Applied AI
+Professional case studies are anonymised. No employer-owned code, internal URLs, employee or client records, credentials or proprietary screenshots are included. Business impact is qualitative; no unverified numerical results are claimed.
