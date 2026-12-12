@@ -51,6 +51,19 @@ The following are anonymised summaries of professional work, not copies of emplo
 | Missing employee identifier detection | Exception reporting to identify incomplete workforce identifiers and support remediation. |
 | Compliance exception reporting | Focused reporting to surface gaps and support governance follow-up. |
 
+
+## Technical demonstration projects
+
+Independent, AI-assisted portfolio examples using synthetic data. These are not employer implementations. Review and run the examples before discussing them as hands-on experience.
+
+| Project | Implementation |
+| --- | --- |
+| [Compliance monitoring](projects/compliance-monitor) | Python overdue-action rules |
+| [Workflow automation](projects/workflow-automation) | Python snapshot comparison |
+| [Data quality](projects/data-quality) | Missing and duplicate identifier checks |
+| [Data engineering](projects/data-engineering) | Local SQLite bronze/silver/gold pipeline |
+| [AI risk assistant](projects/ai-risk-assistant) | LLM prompt prototype; no live model integration |
+
 ## Technical approach
 
 ```mermaid
